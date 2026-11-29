@@ -1,0 +1,709 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "template": "welch-mean-sem.pzfx",
+      "sha256": "bd5288df6595ef243aad04e50fc862495959aa91b1eff4774c75c4b6cc8447ba",
+      "table_index": 1,
+      "graph_index": 1,
+      "prism_version": "10.3.1.509",
+      "analysis": "welch-t",
+      "error_bars": "sem",
+      "experimental_design": "WELCH_T_TEST",
+      "pairing": "independent",
+      "label": "独立样本双侧 Welch t，Mean ± SEM",
+      "layout": "column",
+      "groups": 2,
+      "minimum_observations": 2,
+      "results_index": 1,
+      "native_parameters": {
+        "@class": "AnalysisParameters",
+        "$id": "analyses/two_sample_tests/parameters.schema.json",
+        "version": "0.0.0",
+        "content": {
+          "experimentalDesign": "WELCH_T_TEST",
+          "calc": {
+            "modelComparisonAIC": false,
+            "ciOfDifferenceBetweenMedians": false,
+            "ciOfMedianOfDifferences": false,
+            "usePrattMethod": false
+          },
+          "residuals": {
+            "diagnostics": {
+              "normalityTests": false
+            },
+            "graphs": {
+              "residualsPlot": false,
+              "homoscedasticityPlot": false,
+              "qqPlot": false,
+              "heatMapPlot": false
+            }
+          },
+          "report": {
+            "descriptiveStatistics": false
+          },
+          "graph": {
+            "differences": false,
+            "correlation": false,
+            "ranks": false,
+            "confidenceInterval": true
+          },
+          "options": {
+            "swapDirection": true,
+            "pValueTailType": "P_VALUE_TWO_TAILED",
+            "significanceLevel": 0.05
+          },
+          "output": {
+            "significantDigitCount": 4,
+            "pValueStyle": {
+              "type": "P_VALUE_STYLE_GP",
+              "decimalDigitCount": 6
+            }
+          }
+        }
+      },
+      "sidedness": "two-tailed"
+    },
+    {
+      "template": "welch-mean-sd.pzfx",
+      "sha256": "2ade553fb9a88e902fd705a17e8f9a35d655533cd1f506b2942c8986f1ec56fb",
+      "table_index": 1,
+      "graph_index": 1,
+      "prism_version": "10.3.1.509",
+      "analysis": "welch-t",
+      "error_bars": "sd",
+      "experimental_design": "WELCH_T_TEST",
+      "pairing": "independent",
+      "label": "独立样本双侧 Welch t，Mean ± SD",
+      "layout": "column",
+      "groups": 2,
+      "minimum_observations": 2,
+      "results_index": 1,
+      "native_parameters": {
+        "@class": "AnalysisParameters",
+        "$id": "analyses/two_sample_tests/parameters.schema.json",
+        "version": "0.0.0",
+        "content": {
+          "experimentalDesign": "WELCH_T_TEST",
+          "calc": {
+            "modelComparisonAIC": false,
+            "ciOfDifferenceBetweenMedians": false,
+            "ciOfMedianOfDifferences": false,
+            "usePrattMethod": false
+          },
+          "residuals": {
+            "diagnostics": {
+              "normalityTests": false
+            },
+            "graphs": {
+              "residualsPlot": false,
+              "homoscedasticityPlot": false,
+              "qqPlot": false,
+              "heatMapPlot": false
+            }
+          },
+          "report": {
+            "descriptiveStatistics": false
+          },
+          "graph": {
+            "differences": false,
+            "correlation": false,
+            "ranks": false,
+            "confidenceInterval": true
+          },
+          "options": {
+            "swapDirection": true,
+            "pValueTailType": "P_VALUE_TWO_TAILED",
+            "significanceLevel": 0.05
+          },
+          "output": {
+            "significantDigitCount": 4,
+            "pValueStyle": {
+              "type": "P_VALUE_STYLE_GP",
+              "decimalDigitCount": 6
+            }
+          }
+        }
+      },
+      "sidedness": "two-tailed"
+    },
+    {
+      "template": "student-t-sem.pzfx",
+      "sha256": "d5b767f03da4e403c5486d07630869cecd789deacd34eb6af892a11a9ffa548b",
+      "table_index": 1,
+      "graph_index": 1,
+      "prism_version": "10.3.1.509",
+      "analysis": "student-t",
+      "error_bars": "sem",
+      "experimental_design": "UNPAIRED_T_TEST",
+      "pairing": "independent",
+      "label": "等方差独立样本双侧 t，Mean ± SEM",
+      "layout": "column",
+      "groups": 2,
+      "minimum_observations": 2,
+      "results_index": 1,
+      "native_parameters": {
+        "@class": "AnalysisParameters",
+        "$id": "analyses/two_sample_tests/parameters.schema.json",
+        "version": "0.0.0",
+        "content": {
+          "experimentalDesign": "UNPAIRED_T_TEST",
+          "calc": {
+            "modelComparisonAIC": false,
+            "ciOfDifferenceBetweenMedians": false,
+            "ciOfMedianOfDifferences": false,
+            "usePrattMethod": false
+          },
+          "residuals": {
+            "diagnostics": {
+              "normalityTests": false
+            },
+            "graphs": {
+              "residualsPlot": false,
+              "homoscedasticityPlot": false,
+              "qqPlot": false,
+              "heatMapPlot": false
+            }
+          },
+          "report": {
+            "descriptiveStatistics": false
+          },
+          "graph": {
+            "differences": false,
+            "correlation": false,
+            "ranks": false,
+            "confidenceInterval": true
+          },
+          "options": {
+            "swapDirection": true,
+            "pValueTailType": "P_VALUE_TWO_TAILED",
+            "significanceLevel": 0.05
+          },
+          "output": {
+            "significantDigitCount": 4,
+            "pValueStyle": {
+              "type": "P_VALUE_STYLE_GP",
+              "decimalDigitCount": 6
+            }
+          }
+        }
+      },
+      "sidedness": "two-tailed"
+    },
+    {
+      "template": "paired-t-sem.pzfx",
+      "sha256": "53e12f88a311fe3ad73c27a6cb608571a715c09654ae98df4de1ad2c1b68ad01",
+      "table_index": 1,
+      "graph_index": 1,
+      "prism_version": "10.3.1.509",
+      "analysis": "paired-t",
+      "error_bars": "sem",
+      "experimental_design": "PAIRED_T_TEST",
+      "pairing": "paired",
+      "label": "配对双侧 t，Mean ± SEM",
+      "layout": "column",
+      "groups": 2,
+      "minimum_observations": 2,
+      "results_index": 1,
+      "native_parameters": {
+        "@class": "AnalysisParameters",
+        "$id": "analyses/two_sample_tests/parameters.schema.json",
+        "version": "0.0.0",
+        "content": {
+          "experimentalDesign": "PAIRED_T_TEST",
+          "calc": {
+            "modelComparisonAIC": false,
+            "ciOfDifferenceBetweenMedians": false,
+            "ciOfMedianOfDifferences": false,
+            "usePrattMethod": false
+          },
+          "residuals": {
+            "diagnostics": {
+              "normalityTests": false
+            },
+            "graphs": {
+              "residualsPlot": false,
+              "homoscedasticityPlot": false,
+              "qqPlot": false,
+              "heatMapPlot": false
+            }
+          },
+          "report": {
+            "descriptiveStatistics": false
+          },
+          "graph": {
+            "differences": false,
+            "correlation": false,
+            "ranks": false,
+            "confidenceInterval": true
+          },
+          "options": {
+            "swapDirection": true,
+            "pValueTailType": "P_VALUE_TWO_TAILED",
+            "significanceLevel": 0.05
+          },
+          "output": {
+            "significantDigitCount": 4,
+            "pValueStyle": {
+              "type": "P_VALUE_STYLE_GP",
+              "decimalDigitCount": 6
+            }
+          }
+        }
+      },
+      "sidedness": "two-tailed"
+    },
+    {
+      "template": "mann-whitney-sem.pzfx",
+      "sha256": "42fb3ac50ef7b8b4ec0c6f6218ae6ad4671d4db3c1354b5c2ef4518c143cbee8",
+      "table_index": 1,
+      "graph_index": 1,
+      "prism_version": "10.3.1.509",
+      "analysis": "mann-whitney",
+      "error_bars": "sem",
+      "experimental_design": "MANN_WHITNEY_TEST",
+      "pairing": "independent",
+      "label": "双侧 Mann–Whitney，Mean ± SEM",
+      "layout": "column",
+      "groups": 2,
+      "minimum_observations": 2,
+      "results_index": 1,
+      "native_parameters": {
+        "@class": "AnalysisParameters",
+        "$id": "analyses/two_sample_tests/parameters.schema.json",
+        "version": "0.0.0",
+        "content": {
+          "experimentalDesign": "MANN_WHITNEY_TEST",
+          "calc": {
+            "modelComparisonAIC": false,
+            "ciOfDifferenceBetweenMedians": false,
+            "ciOfMedianOfDifferences": false,
+            "usePrattMethod": false
+          },
+          "residuals": {
+            "diagnostics": {
+              "normalityTests": false
+            },
+            "graphs": {
+              "residualsPlot": false,
+              "homoscedasticityPlot": false,
+              "qqPlot": false,
+              "heatMapPlot": false
+            }
+          },
+          "report": {
+            "descriptiveStatistics": false
+          },
+          "graph": {
+            "differences": false,
+            "correlation": false,
+            "ranks": false,
+            "confidenceInterval": true
+          },
+          "options": {
+            "swapDirection": true,
+            "pValueTailType": "P_VALUE_TWO_TAILED",
+            "significanceLevel": 0.05
+          },
+          "output": {
+            "significantDigitCount": 4,
+            "pValueStyle": {
+              "type": "P_VALUE_STYLE_GP",
+              "decimalDigitCount": 6
+            }
+          }
+        }
+      },
+      "sidedness": "two-tailed"
+    },
+    {
+      "template": "wilcoxon-sem.pzfx",
+      "sha256": "a0c54850b23436f506303462f88f056160ceeb38f0e4d0d420a287f62afa7dc6",
+      "table_index": 1,
+      "graph_index": 1,
+      "prism_version": "10.3.1.509",
+      "analysis": "wilcoxon",
+      "error_bars": "sem",
+      "experimental_design": "WILCOXON_TEST",
+      "pairing": "paired",
+      "label": "双侧 Wilcoxon 配对符号秩检验，Mean ± SEM",
+      "layout": "column",
+      "groups": 2,
+      "minimum_observations": 2,
+      "results_index": 1,
+      "native_parameters": {
+        "@class": "AnalysisParameters",
+        "$id": "analyses/two_sample_tests/parameters.schema.json",
+        "version": "0.0.0",
+        "content": {
+          "experimentalDesign": "WILCOXON_TEST",
+          "calc": {
+            "modelComparisonAIC": false,
+            "ciOfDifferenceBetweenMedians": false,
+            "ciOfMedianOfDifferences": false,
+            "usePrattMethod": false
+          },
+          "residuals": {
+            "diagnostics": {
+              "normalityTests": false
+            },
+            "graphs": {
+              "residualsPlot": false,
+              "homoscedasticityPlot": false,
+              "qqPlot": false,
+              "heatMapPlot": false
+            }
+          },
+          "report": {
+            "descriptiveStatistics": false
+          },
+          "graph": {
+            "differences": false,
+            "correlation": false,
+            "ranks": false,
+            "confidenceInterval": true
+          },
+          "options": {
+            "swapDirection": true,
+            "pValueTailType": "P_VALUE_TWO_TAILED",
+            "significanceLevel": 0.05
+          },
+          "output": {
+            "significantDigitCount": 4,
+            "pValueStyle": {
+              "type": "P_VALUE_STYLE_GP",
+              "decimalDigitCount": 6
+            }
+          }
+        }
+      },
+      "sidedness": "two-tailed"
+    },
+    {
+      "template": "anova-tukey-sem.pzfx",
+      "sha256": "6b0f6e06dc4b018914bef30a78832f3a6ff1a65f25a6281701324f57e4bc72d4",
+      "table_index": 1,
+      "graph_index": 1,
+      "prism_version": "10.3.1.509",
+      "analysis": "anova-tukey",
+      "error_bars": "sem",
+      "experimental_design": "ORDINARY_ANOVA",
+      "pairing": "independent",
+      "label": "三组单因素 ANOVA + Tukey 全部组间比较，Mean ± SEM",
+      "layout": "column",
+      "groups": 3,
+      "minimum_observations": 2,
+      "results_index": 1,
+      "native_parameters": {
+        "@class": "AnalysisParameters",
+        "$id": "analyses/one_way_anova/parameters.schema.json",
+        "version": "0.0.0",
+        "content": {
+          "experimentalDesign": "ORDINARY_ANOVA",
+          "calc": {
+            "modelComparisonAIC": false
+          },
+          "repeatedMeasures": {
+            "method": "OPTIONAL",
+            "assumeSphericity": false,
+            "removeNonPositiveRandomEffects": true,
+            "useInitialValuesFromGLM": true
+          },
+          "postTests": {
+            "type": "PAIRWISE_TESTS",
+            "pairwiseTests": {
+              "pairwiseDesign": {
+                "type": "ALL_VS_ALL",
+                "controlID": {
+                  "col": {
+                    "idx": 0,
+                    "title": "Control",
+                    "uid": "FA032234-1EA4-4E45-989E-DBFD0BB2BF95"
+                  }
+                },
+                "selectedPairIDList": []
+              },
+              "multipleComparisons": {
+                "type": "STATISTICAL",
+                "statistical": {
+                  "test": "TUKEY",
+                  "report": {
+                    "adjustedPValues": true
+                  },
+                  "options": {
+                    "significanceLevel": 0.05
+                  }
+                },
+                "fdr": {
+                  "test": "BENJAMINI_KRIEGER_YEKUTIELI",
+                  "options": {
+                    "discoveryLevel": 0.05
+                  }
+                },
+                "noCorrection": {
+                  "options": {
+                    "significanceLevel": 0.05
+                  }
+                }
+              },
+              "graph": {
+                "differences": false,
+                "confidenceIntervals": false
+              },
+              "options": {
+                "swapDirection": false
+              }
+            }
+          },
+          "residuals": {
+            "diagnostics": {
+              "normalityTests": false,
+              "heteroscedasticityTests": true
+            },
+            "graphs": {
+              "residualsPlot": false,
+              "homoscedasticityPlot": false,
+              "qqPlot": false,
+              "heatMapPlot": false
+            }
+          },
+          "report": {
+            "descriptiveStatistics": false,
+            "goodnessOfFit": false
+          },
+          "graph": {
+            "ranks": false
+          },
+          "output": {
+            "significantDigitCount": 4,
+            "pValueStyle": {
+              "type": "P_VALUE_STYLE_GP",
+              "decimalDigitCount": 6
+            }
+          }
+        }
+      },
+      "post_test": "TUKEY",
+      "comparison_design": "ALL_VS_ALL"
+    },
+    {
+      "template": "paired-t-bar-points-sem.pzfx",
+      "sha256": "e9b2d49e67953d64d00620b0012a3c3d7c544ad54ebad2e984f277d0f01e8784",
+      "table_index": 1,
+      "graph_index": 1,
+      "prism_version": "10.6.0.890",
+      "analysis": "paired-t",
+      "error_bars": "sem",
+      "experimental_design": "PAIRED_T_TEST",
+      "pairing": "paired",
+      "label": "配对双侧 t，Mean ± SEM；柱状 + 原始点；1 pt 柱边框",
+      "layout": "column",
+      "groups": 2,
+      "minimum_observations": 2,
+      "results_index": 1,
+      "native_parameters": {
+        "@class": "AnalysisParameters",
+        "$id": "analyses/two_sample_tests/parameters.schema.json",
+        "version": "0.0.0",
+        "analysisClass": "T_TESTS_AND_NONPARAMETRIC",
+        "content": {
+          "experimentalDesign": "PAIRED_T_TEST",
+          "calc": {
+            "modelComparisonAIC": false,
+            "ciOfDifferenceBetweenMedians": false,
+            "ciOfMedianOfDifferences": false,
+            "usePrattMethod": false
+          },
+          "residuals": {
+            "diagnostics": {
+              "normalityTests": false
+            },
+            "graphs": {
+              "residualsPlot": false,
+              "homoscedasticityPlot": false,
+              "qqPlot": false,
+              "heatMapPlot": false
+            }
+          },
+          "report": {
+            "descriptiveStatistics": false
+          },
+          "graph": {
+            "differences": false,
+            "correlation": false,
+            "ranks": false,
+            "confidenceInterval": true
+          },
+          "options": {
+            "swapDirection": true,
+            "pValueTailType": "P_VALUE_TWO_TAILED",
+            "significanceLevel": 0.05
+          },
+          "output": {
+            "significantDigitCount": 4,
+            "pValueStyle": {
+              "type": "P_VALUE_STYLE_GP",
+              "decimalDigitCount": 6
+            }
+          }
+        }
+      },
+      "sidedness": "two-tailed",
+      "style": "bar-points",
+      "template_data_provenance": "Synthetic software validation only",
+      "appearance": {
+        "graph": "bar with individual values",
+        "summary": "Mean ± SEM",
+        "bar_border_points": 1,
+        "selected_graph_text_points": 14
+      },
+      "validation_date": "2026-10-29"
+    },
+    {
+      "template": "student-t-bar-points-sem.pzfx",
+      "sha256": "d681215bcfe73be4f9916685a298337e85d33ff8190248c30bce5cb4ee36bac3",
+      "table_index": 1,
+      "graph_index": 1,
+      "prism_version": "10.6.0.890",
+      "analysis": "student-t",
+      "error_bars": "sem",
+      "experimental_design": "UNPAIRED_T_TEST",
+      "pairing": "independent",
+      "label": "等方差独立样本双侧 t，Mean ± SEM；柱状 + 原始点；1 pt 柱边框",
+      "layout": "column",
+      "groups": 2,
+      "minimum_observations": 2,
+      "results_index": 1,
+      "native_parameters": {
+        "@class": "AnalysisParameters",
+        "$id": "analyses/two_sample_tests/parameters.schema.json",
+        "version": "0.0.0",
+        "analysisClass": "T_TESTS_AND_NONPARAMETRIC",
+        "content": {
+          "experimentalDesign": "UNPAIRED_T_TEST",
+          "calc": {
+            "modelComparisonAIC": false,
+            "ciOfDifferenceBetweenMedians": false,
+            "ciOfMedianOfDifferences": false,
+            "usePrattMethod": false
+          },
+          "residuals": {
+            "diagnostics": {
+              "normalityTests": false
+            },
+            "graphs": {
+              "residualsPlot": false,
+              "homoscedasticityPlot": false,
+              "qqPlot": false,
+              "heatMapPlot": false
+            }
+          },
+          "report": {
+            "descriptiveStatistics": false
+          },
+          "graph": {
+            "differences": false,
+            "correlation": false,
+            "ranks": false,
+            "confidenceInterval": true
+          },
+          "options": {
+            "swapDirection": true,
+            "pValueTailType": "P_VALUE_TWO_TAILED",
+            "significanceLevel": 0.05
+          },
+          "output": {
+            "significantDigitCount": 4,
+            "pValueStyle": {
+              "type": "P_VALUE_STYLE_GP",
+              "decimalDigitCount": 6
+            }
+          }
+        }
+      },
+      "sidedness": "two-tailed",
+      "style": "bar-points",
+      "template_data_provenance": "Synthetic software validation only",
+      "appearance": {
+        "graph": "bar with individual values",
+        "summary": "Mean ± SEM",
+        "bar_border_points": 1,
+        "selected_graph_text_points": 14
+      },
+      "validation_date": "2026-10-29"
+    },
+    {
+      "template": "welch-t-bar-points-sem.pzfx",
+      "sha256": "4649b37564177bf4e337c83ff088c920a9cf48ec055c8bbbfbeda82ccbf0a137",
+      "table_index": 1,
+      "graph_index": 1,
+      "prism_version": "10.6.0.890",
+      "analysis": "welch-t",
+      "error_bars": "sem",
+      "experimental_design": "WELCH_T_TEST",
+      "pairing": "independent",
+      "label": "独立样本双侧 Welch t，Mean ± SEM；柱状 + 原始点；1 pt 柱边框",
+      "layout": "column",
+      "groups": 2,
+      "minimum_observations": 2,
+      "results_index": 1,
+      "native_parameters": {
+        "@class": "AnalysisParameters",
+        "$id": "analyses/two_sample_tests/parameters.schema.json",
+        "version": "0.0.0",
+        "analysisClass": "T_TESTS_AND_NONPARAMETRIC",
+        "content": {
+          "experimentalDesign": "WELCH_T_TEST",
+          "calc": {
+            "modelComparisonAIC": false,
+            "ciOfDifferenceBetweenMedians": false,
+            "ciOfMedianOfDifferences": false,
+            "usePrattMethod": false
+          },
+          "residuals": {
+            "diagnostics": {
+              "normalityTests": false
+            },
+            "graphs": {
+              "residualsPlot": false,
+              "homoscedasticityPlot": false,
+              "qqPlot": false,
+              "heatMapPlot": false
+            }
+          },
+          "report": {
+            "descriptiveStatistics": false
+          },
+          "graph": {
+            "differences": false,
+            "correlation": false,
+            "ranks": false,
+            "confidenceInterval": true
+          },
+          "options": {
+            "swapDirection": true,
+            "pValueTailType": "P_VALUE_TWO_TAILED",
+            "significanceLevel": 0.05
+          },
+          "output": {
+            "significantDigitCount": 4,
+            "pValueStyle": {
+              "type": "P_VALUE_STYLE_GP",
+              "decimalDigitCount": 6
+            }
+          }
+        }
+      },
+      "sidedness": "two-tailed",
+      "style": "bar-points",
+      "template_data_provenance": "Synthetic software validation only",
+      "appearance": {
+        "graph": "bar with individual values",
+        "summary": "Mean ± SEM",
+        "bar_border_points": 1,
+        "selected_graph_text_points": 14
+      },
+      "validation_date": "2026-10-29"
+    }
+  ]
+}

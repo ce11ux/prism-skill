@@ -1,0 +1,15 @@
+Derived from Achuan-2/prism-plot:
+https://github.com/Achuan-2/prism-plot
+Reviewed commit: 81dc8f53fb15723a7794184b397d4aec7ddac437
+Its English and Chinese README explicitly declare MIT. The attribution in LICENSE
+identifies upstream contributors, not a claim that upstream supplied that file.
+
+Native template configurations retain their provenance. Public sample values are
+synthetic and personal login metadata is removed. GraphPad software, installation
+portfolio files and Prism7 XML schemas are not distributed.
+
+zygi/bio_tool_skills was reviewed for concepts only. No prose, code or assets were
+copied. No project license was found in the reviewed Prism subtree at commit
+4a72accdd9119b0aaa96565e74fab7e861094cf0.
+
+GraphPad and Prism are their owners' trademarks. This project is unaffiliated.
