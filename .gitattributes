@@ -1,4 +1,4 @@
 * text=auto eol=lf
-*.pzfx -text
+*.pzfx binary
 *.png binary
 *.pdf binary
