@@ -124,7 +124,10 @@ def main():
         for path in outputs:
             path.parent.mkdir(parents=True, exist_ok=True)
         with source.open('rb') as stream:
-            source_hash = hashlib.file_digest(stream, 'sha256').hexdigest()
+            digest = hashlib.sha256()
+            for block in iter(lambda: stream.read(1024 * 1024), b''):
+                digest.update(block)
+            source_hash = digest.hexdigest()
         report = (review_png(source, preview, args.max_px) if source.suffix.lower() == '.png'
                   else review_vector(source, args.page, args.clip, args.placement_scale, preview, args.max_px))
         report.update(source=str(source), source_sha256=source_hash,

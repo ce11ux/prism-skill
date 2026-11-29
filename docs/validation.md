@@ -1,4 +1,8 @@
-# Release validation — 0.1.0-beta.1
+# Release validation — 0.1.0-beta.2
+
+Beta.2 fixes an inherited Python 3.10 review failure found by public CI in beta.1:
+hashlib.file_digest requires Python 3.11. Streaming SHA-256 now preserves the
+declared Python 3.10 support. Native behavior/templates are unchanged.
 
 Verified 2026-11-29 on Windows, Python 3.13, GraphPad Prism 10.6.0.890, OLE backend.
 Native scripts used GB18030 without BOM. All release inputs were synthetic.
