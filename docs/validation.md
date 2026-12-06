@@ -11,7 +11,7 @@ performed with a licensed Prism installation are recorded separately below.
 检查当前状态时，查看 README 中跟随 `main` 的徽章，或对应提交、发布版本的运行记录。
 持续集成覆盖离线测试；使用已授权 Prism 完成的测试另列于下方。
 
-## Working-tree update — 2026-12-06
+## Workflow validation — 2026-12-06
 
 Validated on Windows with Python 3.13 and GraphPad Prism 10.6.0.890/OLE. Native
 commands used GB18030 scripts and fixed synthetic observations.
@@ -31,9 +31,11 @@ commands used GB18030 scripts and fixed synthetic observations.
 
 Input, spec, script or runtime changes require a new run. Edited checkpoints are
 preserved and reported; an unconfirmed worker exit blocks resume. The Windows CI
-matrix continues to cover Python 3.10 and 3.13. The new working-tree changes await
-their first CI run; the local suite above ran on 3.13. Both versions passed for
-the last published beta.2 release.
+matrix covers Python 3.10 and 3.13. Both jobs passed all 72 tests and the
+documentation checks for commit `2e9b8bf`; see the
+[CI run](https://github.com/ce11ux/prism-skill/actions/runs/47667552526).
+The local suite above ran on 3.13. Both versions also passed for the last
+published beta.2 release.
 
 The public README images are native exports of `examples/two-groups.csv` and the
 fixed `examples/replacement.csv`. Private runtime records remain outside the
